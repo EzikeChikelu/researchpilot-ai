@@ -9,6 +9,8 @@ from fastapi.middleware.cors import CORSMiddleware
 from app.schemas import ResearchRequest
 from app.search import SearchConfigurationError, SearchProviderError, search_web
 from app.synthesis import (
+import utils.transport
+import utils.session
     SynthesisConfigurationError,
     SynthesisProviderError,
     synthesize_report,
